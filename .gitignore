@@ -13,3 +13,6 @@ __pycache__/
 # The site reads live data from this repo; a data.json next to the page is only for local testing
 trial_dashboard/data.json
 trial_dashboard/costs.json
+# Databricks: workspace connection for the VS Code extension (local only)
+databricks.yml
+.databricks/
