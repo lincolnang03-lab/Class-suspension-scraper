@@ -2253,3 +2253,5 @@
 {"time": "2026-11-26T03:29:47+00:00", "job": "live scheduled", "model": "claude-sonnet-5-5", "input_tokens": 2210, "output_tokens": 839, "usd": 0.01281}
 {"time": "2026-11-26T03:30:00+00:00", "job": "live scheduled", "model": "claude-haiku-5-5", "input_tokens": 1496, "output_tokens": 2118, "usd": 0.001209}
 {"time": "2026-11-26T03:30:00+00:00", "job": "live scheduled", "model": "claude-sonnet-5-5", "input_tokens": 2532, "output_tokens": 2356, "usd": 0.028624}
+{"time": "2026-12-02T16:43:42+00:00", "job": "live scheduled", "model": "claude-haiku-5-5", "input_tokens": 1277, "output_tokens": 1071, "usd": 0.000663}
+{"time": "2026-12-02T16:43:42+00:00", "job": "live scheduled", "model": "claude-sonnet-5-5", "input_tokens": 2157, "output_tokens": 40, "usd": 0.004714}
