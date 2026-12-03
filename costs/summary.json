@@ -1,5 +1,5 @@
 {
- "total_usd": 28.707716,
+ "total_usd": 28.764594,
  "months": {
   "2026-10": {
    "usd": 9.860496,
@@ -39,26 +39,26 @@
    }
   },
   "2026-12": {
-   "usd": 0.005377,
-   "calls": 2,
+   "usd": 0.062255,
+   "calls": 6,
    "by_model": {
     "claude-haiku-5-5": {
-     "usd": 0.000663,
-     "calls": 1,
-     "input_tokens": 1277,
-     "output_tokens": 1071
+     "usd": 0.001795,
+     "calls": 3,
+     "input_tokens": 4250,
+     "output_tokens": 2740
     },
     "claude-sonnet-5-5": {
-     "usd": 0.004714,
-     "calls": 1,
-     "input_tokens": 2157,
-     "output_tokens": 40
+     "usd": 0.06046,
+     "calls": 3,
+     "input_tokens": 6590,
+     "output_tokens": 4728
     }
    },
    "by_job": {
-    "live": 0.005377
+    "live": 0.062255
    }
   }
  },
- "updated": "2026-12-02T16:43:42+00:00"
+ "updated": "2026-12-03T20:58:43+00:00"
 }
