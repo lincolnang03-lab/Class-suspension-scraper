@@ -19541,5 +19541,12 @@
     "scrape_status": "no_article",
     "warnings": [],
     "suspensions": []
+  },
+  "2026-12-12": {
+    "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-december-12-2026/",
+    "has_suspensions": false,
+    "scrape_status": "no_article",
+    "warnings": [],
+    "suspensions": []
   }
 }
