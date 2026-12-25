@@ -2276,3 +2276,5 @@
 {"time": "2026-12-21T00:20:43+00:00", "job": "live scheduled", "model": "claude-haiku-5-5", "input_tokens": 1676, "output_tokens": 29, "usd": 0.000182}
 {"time": "2026-12-22T02:38:19+00:00", "job": "live scheduled", "model": "claude-haiku-5-5", "input_tokens": 1268, "output_tokens": 58, "usd": 0.000156}
 {"time": "2026-12-23T01:14:44+00:00", "job": "live scheduled", "model": "claude-haiku-5-5", "input_tokens": 1525, "output_tokens": 30, "usd": 0.000168}
+{"time": "2026-12-25T01:14:04+00:00", "job": "live scheduled", "model": "claude-haiku-5-5", "input_tokens": 2650, "output_tokens": 149, "usd": 0.000339}
+{"time": "2026-12-25T01:14:04+00:00", "job": "live scheduled", "model": "claude-sonnet-5-5", "input_tokens": 1992, "output_tokens": 40, "usd": 0.004384}
